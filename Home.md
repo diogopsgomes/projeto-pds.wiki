@@ -4,11 +4,7 @@ Digitalização da Rede Nacional de Museus
 
 Aplicação web de gestão e centralização de todos os museus portugueses numa plataforma única
 
-
-
 ![Logótipo](https://stuff.diogopsgomes.pt/musewww-logo@300.svg)
-
-
 
 ## Descrição do problema
 
