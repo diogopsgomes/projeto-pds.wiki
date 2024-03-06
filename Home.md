@@ -6,7 +6,7 @@ Web app de gestão e centralização de todos os museus a nível nacional numa p
 
 
 
-![Logótipo](https://stuff.diogopsgomes.pt/musewww-logo.svg)
+![Logótipo](https://stuff.diogopsgomes.pt/musewww-logo@300.svg)
 
 
 
