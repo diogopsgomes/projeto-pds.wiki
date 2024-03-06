@@ -24,5 +24,5 @@ Visando globalmente promover a utilização das tecnologias da informação e da
 - Promover iniciativas de formação;
 - Disponibilizar e facilitar o acesso à informação;
 - Promover a cooperação entre todos os participantes do projeto;
-- Permitir o alojamento gratuito de uma página Internet dedicada aos Museus participantes.
+- Permitir o alojamento gratuito de uma página Internet dedicada aos Museus participantes;
 - Promover a salvaguarda e conservação do património.
