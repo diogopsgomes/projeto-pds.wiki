@@ -2,7 +2,7 @@
 
 Digitalização da Rede Nacional de Museus
 
-Web app de gestão e centralização de todos os museus a nível nacional numa plataforma única
+Aplicação web de gestão e centralização de todos os museus portugueses numa plataforma única
 
 
 
