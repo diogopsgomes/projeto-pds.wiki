@@ -4,7 +4,11 @@ Digitalização da Rede Nacional de Museus
 
 Web app de gestão e centralização de todos os museus a nível nacional numa plataforma única
 
-![Logótipo](https://stuff.diogopsgomes.pt/musewww-logo.svg)
+
+
+![Logótipo](https://stuff.diogopsgomes.pt/musewww-logo@300.svg)
+
+
 
 ## Descrição do problema
 
